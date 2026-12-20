@@ -47,7 +47,7 @@ Design decisions:
 
 ## How to run
 
-Requires Node.js 20 or newer to run the built server (`engines` in `package.json`). Building and testing need Node.js 22.12 or newer, because vitest 5 does not support Node 20.
+Requires Node.js 22 or newer (`engines` in `package.json`). Building and testing need Node.js 22.12 or newer, because of vitest 5.
 
 ```bash
 npm install
@@ -118,7 +118,7 @@ The suite has 46 tests in five files:
 
 HTTP is stubbed in every test. Most stubs replay files in `tests/fixtures/`, which are real responses recorded on 2026-12-19 with `npm run fixtures` (`scripts/fetch-fixtures.mjs`). That script removes maintainer contact fields and email addresses and cuts the departures list to five rows; nothing else is changed. A few cases that the recordings do not contain (a cancelled trip, a service warning, an address in the stop search) use small hand-written payloads, and the test says so in a comment.
 
-`.github/workflows/ci.yml` runs typecheck, tests and build on Node 22 and 24. Both jobs passed on 20 December 2026.
+`.github/workflows/ci.yml` runs typecheck, tests and build on Node 22, 24 and 26. All three jobs passed on 20 December 2026.
 
 ## Results
 
@@ -158,7 +158,6 @@ The `category` and `format` filters were also run once against the live portal t
 - Connecting from Claude Desktop, Claude Code or MCP Inspector. The config snippets above follow the documented format of each client, and the server was exercised over stdio by the SDK client in `scripts/smoke.mjs`, but it has not been started from any of those three hosts. Needed: the client installed, and for Claude an account.
 - The `portalUrl` field. Dataset results include a link of the form `https://daten.berlin.de/datensaetze/<name>`. Whether this pattern resolves was not checked, because the portal returned 403 to command-line requests. Needed: open one of the links in a browser.
 - Publishing to npm or running through `npx`. `package.json` has a `bin` entry, but the package is not published. Needed: an npm account.
-- Running the built server on Node 20. `package.json` allows it and the runtime dependencies (MCP SDK, zod) declare support for it, but every run so far was on Node 24.11.
 - Windows and Linux. Only run on macOS.
 
 ## Limitations
