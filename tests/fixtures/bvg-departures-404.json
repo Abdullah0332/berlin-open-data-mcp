@@ -1,0 +1,5 @@
+{
+  "message": "LOCATION: location/stop not found",
+  "code": "NOT_FOUND",
+  "isHafasError": true
+}

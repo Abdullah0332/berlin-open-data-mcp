@@ -1,0 +1,34 @@
+{
+  "name": "berlin-open-data-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing Berlin open data (CKAN dataset register) and BVG public-transport departures as tools",
+  "license": "MIT",
+  "author": "Muhammad Abdullah Khan",
+  "type": "module",
+  "bin": {
+    "berlin-open-data-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "node dist/index.js",
+    "smoke": "node scripts/smoke.mjs",
+    "fixtures": "node scripts/fetch-fixtures.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

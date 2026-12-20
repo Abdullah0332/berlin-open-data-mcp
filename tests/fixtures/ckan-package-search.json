@@ -1,0 +1,709 @@
+{
+  "help": "https://datenregister.berlin.de/api/3/action/help_show?name=package_search",
+  "success": true,
+  "result": {
+    "count": 17,
+    "facets": {},
+    "results": [
+      {
+        "attribution_text": "",
+        "author": "Senatsverwaltung für Umwelt, Verkehr und Klimaschutz ",
+        "berlin_source": "webform",
+        "berlin_type": "datensatz",
+        "data_anonymized": false,
+        "date_released": "2010-09-01",
+        "geographical_coverage": "Berlin",
+        "geographical_granularity": "GPS-Koordinaten",
+        "id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+        "isopen": true,
+        "license_id": "cc-by",
+        "license_title": "Creative Commons Attribution",
+        "license_url": "https://opendefinition.org/licenses/cc-by/",
+        "metadata_created": "2016-02-18T20:45:00.902981",
+        "metadata_modified": "2020-09-09T15:06:42.305683",
+        "name": "radrouten-und-radverkehrsanlagen--gps-tracks-fur-die-radrouten-durch-berlin",
+        "notes": "GPS-Tracks für die Radrouten durch das Berliner Stadtgebiet. Berlin besitzt mittlerweile ein Netz an Radrouten und Radwegen. Die Routen sollen die Hauptziele des Radverkehrs ausgehend vom Zentrum der Stadt sicher und bequem miteinander verbinden.\r\nDie Routen sind für die Radfahrer schnell zu erkennen, sie werden sukzessive eigens ausgeschildert. Zusätzlich zu den Berliner Radrouten führen derzeit vier überregionale Radfernwege durch Berlin: der Europaradweg R1 (West) und (Ost), die Radfernwege Berlin-Kopenhagen und Berlin-Usedom.",
+        "num_resources": 14,
+        "num_tags": 7,
+        "organization": {
+          "id": "6711761c-f11c-4db3-9807-bef568b73e75",
+          "name": "senatsverwaltung-fur-stadtentwicklung-und-umwelt",
+          "title": "Senatsverwaltung für Umwelt, Mobilität, Verbraucher- und Klimaschutz",
+          "type": "organization",
+          "description": "https://www.berlin.de/sen/uvk/\r\n\r\nehemals Senatsverwaltung für Stadtentwicklung und Umwelt",
+          "image_url": "",
+          "created": "2016-01-29T17:11:30.257362",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "6711761c-f11c-4db3-9807-bef568b73e75",
+        "personal_data": false,
+        "personal_data_exemption": false,
+        "private": false,
+        "state": "active",
+        "temporal_granularity": "Keine",
+        "title": "14 Radrouten und Radverkehrsanlagen - GPS-Tracks für die Radrouten durch Berlin",
+        "type": "dataset",
+        "url": "https://www.berlin.de/sen/uvk/verkehr/verkehrsplanung/radverkehr/radverkehrsnetz/radrouten/",
+        "version": "",
+        "groups": [
+          {
+            "description": "",
+            "display_name": "Geographie und Stadtplanung",
+            "id": "c58e42d2-bb5f-4a90-ba92-db6e3a895d7d",
+            "image_display_url": "",
+            "name": "geo",
+            "title": "Geographie und Stadtplanung"
+          }
+        ],
+        "resources": [
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945247",
+            "description": "Wannseeroute | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "c40f16ef-b632-4f08-a346-b373f26a59ab",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945247",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 0,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/wannseeroute_rr1.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945262",
+            "description": "Gatow-Route | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "e42a7afa-9d88-4c3e-a249-6b4f1d640b82",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945262",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 1,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/gatowroute_rr2.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945266",
+            "description": "Spandau-Route | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "2760d15e-0a61-4dac-9dfa-d5e993368731",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945266",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 2,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/spandau_route_rr3.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945269",
+            "description": "Hellersdorf-Route | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "0731a657-4f40-43b7-b13e-81288c02b8ce",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945269",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 3,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/hellersdorf_route_rr8.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945272",
+            "description": "Teltow-Route | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "ba3dd99c-328e-4d42-8567-0d3443b1983d",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945272",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 4,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/teltow_route_rr12.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945275",
+            "description": "Nordspange | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "f29147e4-160d-4ff6-b16b-cb67077070e4",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945275",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 5,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/nordspange_tr2.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945278",
+            "description": "Südspange | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "c71aa24a-84e4-4955-b4d0-bb96a291582b",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945278",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 6,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/suedspange_tr4.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945281",
+            "description": "Berliner Mauerweg 1 (Stadtroute) | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "2597089d-d67a-4253-9628-5e1737d37174",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945281",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 7,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/mauerweg_1.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945284",
+            "description": "Berliner Mauerweg 2 (Südroute) | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "54fa233e-72d3-4883-b26e-a68ce1ede99e",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945284",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 8,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/mauerweg_2.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945287",
+            "description": "Berliner Mauerweg 3 (Westroute) | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "ae778394-0e0e-478e-9a4b-5d6b77296d9c",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945287",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 9,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/mauerweg_3.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945290",
+            "description": "Europaradweg (West)  | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "4be92105-26a3-43bc-a940-01907c757fc7",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945290",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 10,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/europaradweg_r1_west.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945293",
+            "description": "Europaradweg (Ost) | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "42c628cb-190c-4d9f-aa0b-a11978a2199f",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945293",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 11,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/europaradweg_r1_ost.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945296",
+            "description": "Radfernweg Berlin-Kopenhagen | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "b066ddb8-955d-4f1d-97e7-52e9ee1e7539",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945296",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 12,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/radfernweg_berlin_kopenhagen.gpx",
+            "url_type": null
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2016-02-18T21:45:00.945299",
+            "description": "Radfernweg Berlin-Usedom | de",
+            "format": "gpx",
+            "hash": "",
+            "id": "92b7f850-3338-4bba-81c9-d9b37b94ab58",
+            "last_modified": null,
+            "metadata_modified": "2016-02-18T21:45:00.945299",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "",
+            "package_id": "f420d4bf-3c67-4dd1-8f5f-d342712ab01e",
+            "position": 13,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrsplanung/radverkehr/radrouten/radfernweg_berlin_usedom.gpx",
+            "url_type": null
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "europaradweg",
+            "id": "385c988f-cbb0-4a45-bc3f-e858d64b568f",
+            "name": "europaradweg",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "fahrrad",
+            "id": "3dc29c95-e8dc-45db-8ba1-b56509d24b2a",
+            "name": "fahrrad",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "rad",
+            "id": "ed6389a4-7f95-4290-917a-7c925826f409",
+            "name": "rad",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "radfahrer",
+            "id": "76206cd3-ed1e-4d7d-853e-052872564d4c",
+            "name": "radfahrer",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "radfahrstrecken",
+            "id": "4bdc5af3-9630-43e7-8bcc-0d2e4d8668d0",
+            "name": "radfahrstrecken",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "radfernwege",
+            "id": "150a6492-d4fb-4256-917a-b734ba263597",
+            "name": "radfernwege",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "radrouten",
+            "id": "b564bcb3-9508-4229-8648-7e71a1c155e1",
+            "name": "radrouten",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt Berlin",
+        "berlin_source": "harvest-fisbroker",
+        "berlin_type": "datensatz",
+        "data_anonymized": false,
+        "date_released": "2024-05-13",
+        "date_updated": "2026-06-30",
+        "geographical_coverage": "Berlin",
+        "geographical_granularity": "Berlin",
+        "id": "f33f407e-26b3-4a15-861d-b411937b8aa1",
+        "isopen": true,
+        "license_id": "dl-de-zero-2.0",
+        "license_title": "Datenlizenz Deutschland – Zero – Version 2.0",
+        "license_url": "https://www.govdata.de/dl-de/zero-2-0",
+        "metadata_created": "2025-12-18T15:11:07.865679",
+        "metadata_modified": "2026-07-02T04:52:53.215986",
+        "name": "fahrradreparaturstationen-wfs-ffeaba56",
+        "notes": "Im Rahmen des Forschungsprojekts zum erweiterten umweltsensitiven Verkehrsmanagementsystem (eUVM), Teilprojekt Maßnahmenumsetzung wurden Fahrradreparaturstationen über alle Bezirke verteilt aufgebaut. So werden die Reparaturstationen an Orten platziert, an denen starke Radverkehrsaufkommen gemessen werden oder der Radverkehr gezielt gefördert werden soll. Diese sind durch das Fahrrad Berlin Design gekennzeichnet.\nStationen, die nicht im Fahrrad Berlin Design sind, wurden zumindest insofern bekannt in diesem Datensatz mit aufgenommen. Für die Vollständigkeit dieser Auflistung besteht keine Gewähr.",
+        "num_resources": 2,
+        "num_tags": 11,
+        "organization": {
+          "id": "fbd2d85b-f5df-4e95-82f4-48544e72783a",
+          "name": "harvester-fis-broker",
+          "title": "Harvester FIS Broker",
+          "type": "organization",
+          "description": "",
+          "image_url": "",
+          "created": "2016-01-29T17:11:14.924180",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "fbd2d85b-f5df-4e95-82f4-48544e72783a",
+        "personal_data": false,
+        "personal_data_exemption": false,
+        "preview_image": "https://gdi.berlin.de/data/fahrradreparatur/preview/preview_wfs.png",
+        "private": false,
+        "state": "active",
+        "temporal_granularity": "Keine",
+        "title": "Fahrradreparaturstationen - [WFS]",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "extras": [
+          {
+            "key": "access_constraints",
+            "value": "[\"F\\u00fcr die Nutzung der Daten ist die Datenlizenz Deutschland - Zero - Version 2.0 anzuwenden. Die Lizenz ist \\u00fcber https://www.govdata.de/dl-de/zero-2-0 abrufbar.\", \"{\\\"id\\\":\\\"dl-zero-de/2.0\\\",\\\"name\\\":\\\"Datenlizenz Deutschland - Zero - Version 2.0\\\",\\\"url\\\":\\\"https://www.govdata.de/dl-de/zero-2-0\\\"}\"]"
+          },
+          {
+            "key": "bbox-east-long",
+            "value": "13.8109"
+          },
+          {
+            "key": "bbox-north-lat",
+            "value": "52.6954"
+          },
+          {
+            "key": "bbox-south-lat",
+            "value": "52.3005"
+          },
+          {
+            "key": "bbox-west-long",
+            "value": "12.9709"
+          },
+          {
+            "key": "contact-email",
+            "value": "[removed]"
+          },
+          {
+            "key": "coupled-resource",
+            "value": "[{\"title\": [], \"href\": [\"https://registry.gdi-de.org/id/de.be.csw/74f5ad26-d6bc-302c-bbaf-70d38a62cc49\"], \"uuid\": [\"74f5ad26-d6bc-302c-bbaf-70d38a62cc49\"]}]"
+          },
+          {
+            "key": "dataset-reference-date",
+            "value": "[{\"type\": \"creation\", \"value\": \"2024-05-13\"}, {\"type\": \"publication\", \"value\": \"2026-07-01\"}, {\"type\": \"revision\", \"value\": \"2026-06-30\"}]"
+          },
+          {
+            "key": "frequency-of-update",
+            "value": "asNeeded"
+          },
+          {
+            "key": "graphic-preview-description",
+            "value": "Vorschaubild"
+          },
+          {
+            "key": "graphic-preview-file",
+            "value": "https://gdi.berlin.de/data/fahrradreparatur/preview/preview_wfs.png"
+          },
+          {
+            "key": "guid",
+            "value": "ffeaba56-4d8e-386a-89d1-d0a8d1d1a7a2"
+          },
+          {
+            "key": "licence",
+            "value": "[]"
+          },
+          {
+            "key": "lineage",
+            "value": ""
+          },
+          {
+            "key": "metadata-date",
+            "value": "2026-07-01T08:06:05.854338016Z"
+          },
+          {
+            "key": "metadata-language",
+            "value": "ger"
+          },
+          {
+            "key": "progress",
+            "value": ""
+          },
+          {
+            "key": "resource-type",
+            "value": "service"
+          },
+          {
+            "key": "responsible-party",
+            "value": "[{\"name\": \"Senatsverwaltung f\\u00fcr Mobilit\\u00e4t, Verkehr, Klimaschutz und Umwelt Berlin\", \"roles\": [\"pointOfContact\"]}]"
+          },
+          {
+            "key": "spatial",
+            "value": "{\"type\": \"Polygon\", \"coordinates\": [[[12.9709, 52.3005], [13.8109, 52.3005], [13.8109, 52.6954], [12.9709, 52.6954], [12.9709, 52.3005]]]}"
+          },
+          {
+            "key": "spatial-data-service-type",
+            "value": "download"
+          },
+          {
+            "key": "spatial-reference-system",
+            "value": "http://www.opengis.net/def/crs/EPSG/0/25833"
+          },
+          {
+            "key": "spatial_harvester",
+            "value": "true"
+          },
+          {
+            "key": "harvest_object_id",
+            "value": "1d7a22db-688a-41cf-b553-4fc1c27e3eaf"
+          },
+          {
+            "key": "harvest_source_id",
+            "value": "1dacfb4a-15eb-45c2-862a-65152cc63a83"
+          },
+          {
+            "key": "harvest_source_title",
+            "value": "FIS-Broker"
+          }
+        ],
+        "groups": [
+          {
+            "description": "",
+            "display_name": "Geographie und Stadtplanung",
+            "id": "c58e42d2-bb5f-4a90-ba92-db6e3a895d7d",
+            "image_display_url": "",
+            "name": "geo",
+            "title": "Geographie und Stadtplanung"
+          }
+        ],
+        "resources": [
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2026-07-02T04:52:53.394631",
+            "description": "Maschinenlesbare Endpunkt-Beschreibung des WFS-Service. Weitere Informationen unter https://www.ogc.org/standards/wfs",
+            "format": "WFS",
+            "hash": "",
+            "id": "4091cb9b-071e-4d63-884d-76a3de7513e6",
+            "internal_function": "api_description",
+            "last_modified": null,
+            "main": true,
+            "metadata_modified": "2026-07-02T04:52:53.232577",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "Endpunkt-Beschreibung des WFS-Service",
+            "package_id": "f33f407e-26b3-4a15-861d-b411937b8aa1",
+            "position": 0,
+            "resource_locator_function": "download",
+            "resource_locator_protocol": "",
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://gdi.berlin.de/services/wfs/fahrradreparatur?request=GetCapabilities&service=WFS",
+            "url_type": null,
+            "weight": 10
+          },
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2026-07-02T04:52:53.394644",
+            "description": "API-Endpunkt des WFS-Service. Weitere Informationen unter https://www.ogc.org/standards/wfs",
+            "format": "WFS",
+            "hash": "",
+            "id": "340a9158-3d70-416f-b4d5-f20caf3bdae8",
+            "internal_function": "api_endpoint",
+            "last_modified": null,
+            "main": false,
+            "metadata_modified": "2026-07-02T04:52:53.232966",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "API-Endpunkt des WFS-Service",
+            "package_id": "f33f407e-26b3-4a15-861d-b411937b8aa1",
+            "position": 1,
+            "resource_locator_function": "information",
+            "resource_locator_protocol": "",
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://gdi.berlin.de/services/wfs/fahrradreparatur",
+            "url_type": null,
+            "weight": 15
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "Berlin",
+            "id": "d5e7c3dd-4672-4ef2-b2fa-bf21d78eb036",
+            "name": "Berlin",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Fahrrad",
+            "id": "dd292ba6-79db-4fc0-b5b2-3960c08b68d2",
+            "name": "Fahrrad",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Fahrradreparaturstation",
+            "id": "5bbde3e6-37d8-4d93-95e8-aa3fdd0a7064",
+            "name": "Fahrradreparaturstation",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Fahrradreparatursäule",
+            "id": "9ff213dc-7e04-4551-a289-ec0271c7a28e",
+            "name": "Fahrradreparatursäule",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Geodaten",
+            "id": "73cc7c4d-22ff-4049-a9aa-b1f1d53fa2f0",
+            "name": "Geodaten",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Karten",
+            "id": "e31613b9-4304-46b0-a5f4-d77c506cbb71",
+            "name": "Karten",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Rad",
+            "id": "ed6bc280-da92-419b-9165-fab6cb7e7f91",
+            "name": "Rad",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Radverkehr",
+            "id": "27689f1a-14f1-47f8-92e6-bae2a8d7bf20",
+            "name": "Radverkehr",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Sachdaten",
+            "id": "da59b7e1-ce3a-4722-a6fc-614aae1926f7",
+            "name": "Sachdaten",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "eUVM",
+            "id": "3a59ee3d-47be-4979-89cd-543f491acd62",
+            "name": "eUVM",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "infoFeatureAccessService",
+            "id": "9b00ebe6-7547-4701-8186-5cfcc3369a87",
+            "name": "infoFeatureAccessService",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ],
+    "sort": "score desc, metadata_modified desc",
+    "search_facets": {}
+  }
+}

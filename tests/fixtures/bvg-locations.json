@@ -1,0 +1,71 @@
+[
+  {
+    "type": "stop",
+    "id": "900100003",
+    "name": "S+U Alexanderplatz Bhf (Berlin)",
+    "location": {
+      "type": "location",
+      "id": "900100003",
+      "latitude": 52.521508,
+      "longitude": 13.411267
+    },
+    "products": {
+      "suburban": true,
+      "subway": true,
+      "tram": true,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": true
+    },
+    "ids": {
+      "ifopt": "de:11000:900100003"
+    }
+  },
+  {
+    "type": "stop",
+    "id": "900100024",
+    "name": "S+U Alexanderplatz Bhf/Dircksenstr. (Berlin)",
+    "location": {
+      "type": "location",
+      "id": "900100024",
+      "latitude": 52.521481,
+      "longitude": 13.411924
+    },
+    "products": {
+      "suburban": true,
+      "subway": true,
+      "tram": true,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": true
+    },
+    "ids": {
+      "ifopt": "de:11000:900100024"
+    }
+  },
+  {
+    "type": "stop",
+    "id": "900100026",
+    "name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+    "location": {
+      "type": "location",
+      "id": "900100026",
+      "latitude": 52.52105,
+      "longitude": 13.411285
+    },
+    "products": {
+      "suburban": true,
+      "subway": true,
+      "tram": true,
+      "bus": true,
+      "ferry": false,
+      "express": false,
+      "regional": true
+    },
+    "ids": {
+      "ifopt": "de:11000:900100026"
+    }
+  }
+]

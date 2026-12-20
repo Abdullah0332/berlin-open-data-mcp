@@ -1,0 +1,474 @@
+{
+  "departures": [
+    {
+      "tripId": "1|73308|15|86|19122026",
+      "stop": {
+        "type": "stop",
+        "id": "900100003",
+        "name": "S+U Alexanderplatz Bhf (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100003",
+          "latitude": 52.521508,
+          "longitude": 13.411267
+        },
+        "products": {
+          "suburban": true,
+          "subway": true,
+          "tram": false,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": true
+        },
+        "ids": {
+          "ifopt": "de:11000:900100003"
+        }
+      },
+      "when": "2026-12-19T19:59:00+01:00",
+      "plannedWhen": "2026-12-19T19:58:00+01:00",
+      "delay": 60,
+      "platform": "2 (U8)",
+      "plannedPlatform": "2 (U8)",
+      "prognosisType": "prognosed",
+      "direction": "Wittenau",
+      "provenance": null,
+      "line": {
+        "type": "line",
+        "id": "de-vbb-11000000-u-bahn-u8",
+        "fahrtNr": "19746",
+        "name": "U8",
+        "public": true,
+        "adminCode": "BVU---",
+        "productName": "U",
+        "mode": "train",
+        "product": "subway",
+        "operator": {
+          "type": "operator",
+          "id": "berliner-verkehrsbetriebe",
+          "name": "Berliner Verkehrsbetriebe"
+        }
+      },
+      "remarks": [
+        {
+          "type": "hint",
+          "code": "FK",
+          "text": "Bicycle conveyance"
+        }
+      ],
+      "origin": null,
+      "destination": {
+        "type": "stop",
+        "id": "900096101",
+        "name": "S+U Wittenau (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900096101",
+          "latitude": 52.596451,
+          "longitude": 13.335524
+        },
+        "products": {
+          "suburban": true,
+          "subway": true,
+          "tram": false,
+          "bus": true,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900096101"
+        }
+      },
+      "currentTripPosition": {
+        "type": "location",
+        "latitude": 52.525463,
+        "longitude": 13.405092
+      },
+      "occupancy": "low"
+    },
+    {
+      "tripId": "1|69820|58|86|19122026",
+      "stop": {
+        "type": "stop",
+        "id": "900100026",
+        "name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100026",
+          "latitude": 52.52105,
+          "longitude": 13.411285
+        },
+        "products": {
+          "suburban": false,
+          "subway": false,
+          "tram": true,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900100026"
+        }
+      },
+      "when": "2026-12-19T20:00:00+01:00",
+      "plannedWhen": "2026-12-19T19:58:00+01:00",
+      "delay": 120,
+      "platform": "Pos. 16",
+      "plannedPlatform": "Pos. 16",
+      "prognosisType": "prognosed",
+      "direction": "Hohenschönhausen, Zingster Str.",
+      "provenance": null,
+      "line": {
+        "type": "line",
+        "id": "de-vbb-11000000-tram-m5",
+        "fahrtNr": "40207",
+        "name": "M5",
+        "public": true,
+        "adminCode": "BVT---",
+        "productName": "Tram",
+        "mode": "train",
+        "product": "tram",
+        "operator": {
+          "type": "operator",
+          "id": "berliner-verkehrsbetriebe",
+          "name": "Berliner Verkehrsbetriebe"
+        }
+      },
+      "remarks": [
+        {
+          "type": "hint",
+          "code": "FK",
+          "text": "Bicycle conveyance"
+        }
+      ],
+      "origin": null,
+      "destination": {
+        "type": "stop",
+        "id": "900151003",
+        "name": "Zingster Str. (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900151003",
+          "latitude": 52.57236,
+          "longitude": 13.495164
+        },
+        "products": {
+          "suburban": false,
+          "subway": false,
+          "tram": true,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900151003"
+        }
+      },
+      "currentTripPosition": {
+        "type": "location",
+        "latitude": 52.521014,
+        "longitude": 13.411303
+      },
+      "occupancy": "medium"
+    },
+    {
+      "tripId": "1|70148|60|86|19122026",
+      "stop": {
+        "type": "stop",
+        "id": "900100026",
+        "name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100026",
+          "latitude": 52.52105,
+          "longitude": 13.411285
+        },
+        "products": {
+          "suburban": false,
+          "subway": false,
+          "tram": true,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900100026"
+        }
+      },
+      "when": "2026-12-19T20:01:00+01:00",
+      "plannedWhen": "2026-12-19T19:45:00+01:00",
+      "delay": 960,
+      "platform": "Pos. 15",
+      "plannedPlatform": "Pos. 15",
+      "prognosisType": "prognosed",
+      "direction": "S Hackescher Markt",
+      "provenance": null,
+      "line": {
+        "type": "line",
+        "id": "de-vbb-11000000-tram-m6",
+        "fahrtNr": "42297",
+        "name": "M6",
+        "public": true,
+        "adminCode": "BVT---",
+        "productName": "Tram",
+        "mode": "train",
+        "product": "tram",
+        "operator": {
+          "type": "operator",
+          "id": "berliner-verkehrsbetriebe",
+          "name": "Berliner Verkehrsbetriebe"
+        }
+      },
+      "remarks": [
+        {
+          "type": "hint",
+          "code": "FK",
+          "text": "Bicycle conveyance"
+        }
+      ],
+      "origin": null,
+      "destination": {
+        "type": "stop",
+        "id": "900100002",
+        "name": "S Hackescher Markt (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100002",
+          "latitude": 52.522605,
+          "longitude": 13.402359
+        },
+        "products": {
+          "suburban": true,
+          "subway": false,
+          "tram": true,
+          "bus": true,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900100002"
+        }
+      },
+      "currentTripPosition": {
+        "type": "location",
+        "latitude": 52.521265,
+        "longitude": 13.413137
+      },
+      "occupancy": "low"
+    },
+    {
+      "tripId": "1|70148|61|86|19122026",
+      "stop": {
+        "type": "stop",
+        "id": "900100026",
+        "name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100026",
+          "latitude": 52.52105,
+          "longitude": 13.411285
+        },
+        "products": {
+          "suburban": false,
+          "subway": false,
+          "tram": true,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900100026"
+        }
+      },
+      "when": "2026-12-19T20:03:00+01:00",
+      "plannedWhen": "2026-12-19T19:55:00+01:00",
+      "delay": 480,
+      "platform": "Pos. 15",
+      "plannedPlatform": "Pos. 15",
+      "prognosisType": "prognosed",
+      "direction": "S Hackescher Markt",
+      "provenance": null,
+      "line": {
+        "type": "line",
+        "id": "de-vbb-11000000-tram-m6",
+        "fahrtNr": "42298",
+        "name": "M6",
+        "public": true,
+        "adminCode": "BVT---",
+        "productName": "Tram",
+        "mode": "train",
+        "product": "tram",
+        "operator": {
+          "type": "operator",
+          "id": "berliner-verkehrsbetriebe",
+          "name": "Berliner Verkehrsbetriebe"
+        }
+      },
+      "remarks": [
+        {
+          "type": "hint",
+          "code": "FK",
+          "text": "Bicycle conveyance"
+        }
+      ],
+      "origin": null,
+      "destination": {
+        "type": "stop",
+        "id": "900100002",
+        "name": "S Hackescher Markt (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100002",
+          "latitude": 52.522605,
+          "longitude": 13.402359
+        },
+        "products": {
+          "suburban": true,
+          "subway": false,
+          "tram": true,
+          "bus": true,
+          "ferry": false,
+          "express": false,
+          "regional": false
+        },
+        "ids": {
+          "ifopt": "de:11000:900100002"
+        }
+      },
+      "currentTripPosition": {
+        "type": "location",
+        "latitude": 52.523063,
+        "longitude": 13.415771
+      },
+      "occupancy": "low"
+    },
+    {
+      "tripId": "1|101631|0|86|19122026",
+      "stop": {
+        "type": "stop",
+        "id": "900100003",
+        "name": "S+U Alexanderplatz Bhf (Berlin)",
+        "location": {
+          "type": "location",
+          "id": "900100003",
+          "latitude": 52.521508,
+          "longitude": 13.411267
+        },
+        "products": {
+          "suburban": true,
+          "subway": true,
+          "tram": false,
+          "bus": false,
+          "ferry": false,
+          "express": false,
+          "regional": true
+        },
+        "ids": {
+          "ifopt": "de:11000:900100003"
+        }
+      },
+      "when": "2026-12-19T20:08:00+01:00",
+      "plannedWhen": "2026-12-19T19:35:00+01:00",
+      "delay": 1980,
+      "platform": "2",
+      "plannedPlatform": "2",
+      "prognosisType": "prognosed",
+      "direction": "Brandenburg Hbf",
+      "provenance": null,
+      "line": {
+        "type": "line",
+        "id": "de-vbb-12052000-r-bahn-re1",
+        "fahrtNr": "73786",
+        "name": "RE1",
+        "public": true,
+        "adminCode": "OWRE__",
+        "productName": "RE",
+        "mode": "train",
+        "product": "regional",
+        "operator": {
+          "type": "operator",
+          "id": "odeg-ostdeutsche-eisenbahn-gmbh",
+          "name": "ODEG Ostdeutsche Eisenbahn GmbH"
+        }
+      },
+      "remarks": [
+        {
+          "type": "hint",
+          "code": "FK",
+          "text": "Bicycle conveyance"
+        },
+        {
+          "type": "hint",
+          "code": "pw",
+          "text": "Conveyance of groups is limited"
+        },
+        {
+          "type": "hint",
+          "code": "EO",
+          "text": "Einstiegshilfe - Bitte in der Mitte des Zuges einsteigen"
+        },
+        {
+          "type": "hint",
+          "code": "RO",
+          "text": "space for wheelchairs"
+        },
+        {
+          "type": "hint",
+          "code": "EA",
+          "text": "Behindertengerechte Ausstattung"
+        },
+        {
+          "type": "hint",
+          "code": "LS",
+          "text": "power sockets for laptop"
+        },
+        {
+          "type": "hint",
+          "code": "KL",
+          "text": "air conditioning"
+        },
+        {
+          "type": "hint",
+          "code": "WV",
+          "text": "Wifi available"
+        }
+      ],
+      "origin": null,
+      "destination": {
+        "type": "stop",
+        "id": "900275110",
+        "name": "Brandenburg an der Havel, Hauptbahnhof",
+        "location": {
+          "type": "location",
+          "id": "900275110",
+          "latitude": 52.400792,
+          "longitude": 12.566039
+        },
+        "products": {
+          "suburban": false,
+          "subway": false,
+          "tram": true,
+          "bus": true,
+          "ferry": false,
+          "express": true,
+          "regional": true
+        },
+        "ids": {
+          "ifopt": "de:12051:900275110"
+        }
+      },
+      "currentTripPosition": {
+        "type": "location",
+        "latitude": 52.505606,
+        "longitude": 13.452483
+      }
+    }
+  ],
+  "realtimeDataUpdatedAt": 1797706781
+}
